@@ -42,3 +42,5 @@ bc.  <% form_for(@page) do |f| %>
     <%= f.submit 'Create' %>
   </p>
 <% end %>
+
+Want to know more about using the editor? Check out the [[examples]] page!
