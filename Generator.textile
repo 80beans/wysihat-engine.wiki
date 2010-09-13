@@ -1,4 +1,4 @@
-The WysiHatEngine comes with a generator to get you up and running. After you installed the gem ([[installation]]), you can run it like this:
+The WysiHat Engine comes with a generator to get you up and running. After you installed the gem ([[installation]]), you can run it like this:
 
 bc. script/generate wysihat
 
