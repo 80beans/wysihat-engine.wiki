@@ -1,23 +1,21 @@
-First, install the gem
+To install the gem, put this in your environment file:
 
-@sudo gem install wysihat-engine@
+bc. config.gem 'wysihat-engine', :source => 'http://gemcutter.org'
 
-(If you get the @... could not find gem ...@-error, just run @gem sources -a http://gemcutter.org@ and try again)
+Install and vendor the gem:
 
-And add this to your environment file:
+bc. rake gems:install
+rake gems:unpack
 
-@config.gem 'wysihat-engine'@
+After installing, run the [[generator]] to copy the required files to your application.
 
-Then copy the required files to your app by running the generator:
-
-@script/generate wysihat@
+bc. script/generate wysihat
 
 And migrate your database
 
-@rake db:migrate@
+bc. rake db:migrate
 
-Now you have to add some javascript and stylesheet includes in your layouts file.
-
+Now you have to add some javascript and stylesheet includes in your layouts file
 This includes the default, wysihat and the facebox javascript libraries. It also includes the facebox stylesheet:
 
 bc. <%= javascript_include_tag :defaults, 'wysihat', 'wysihat_engine', 'facebox' %>
