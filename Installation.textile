@@ -39,4 +39,6 @@ bc.  <% form_for(@page) do |f| %>
   </p>
 <% end %>
 
+bq. "Mmmm! Convenience." - Jim Hoskins ("Ruby5 episode 23":http://ruby5.envylabs.com/episodes/24-episode-23-october-30-2009/stories/185-wysihat-engine)
+
 Want to know more about using the editor? Check out the [[examples]] page!
