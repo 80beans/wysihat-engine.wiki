@@ -2,7 +2,7 @@ First, install the gem
 
 @sudo gem install wysihat-engine@
 
-(If you get the @... could not find gem ... @ -error, just run @gem sources -a http://gemcutter.org@ and try again)
+(If you get the @... could not find gem ...@-error, just run @gem sources -a http://gemcutter.org@ and try again)
 
 Then copy the required files to your app by running the generator:
 
