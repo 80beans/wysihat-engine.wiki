@@ -7,11 +7,11 @@ Install and vendor the gem:
 bc. rake gems:install
 rake gems:unpack
 
-After installing, run the [[generator]] to copy the required files to your application.
+After installing, run the [[generator]] to copy the required files to your application:
 
 bc. script/generate wysihat
 
-And migrate your database
+And migrate your database:
 
 bc. rake db:migrate
 
