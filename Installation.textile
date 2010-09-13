@@ -19,7 +19,7 @@ h2. Including the javascript & stylesheets
 
 Now you have to add some javascript and stylesheet includes in your layouts file.
 
-WysiHatEngine comes with a minfied and concatenated file called wysihat_engine_pack.js (it includes the wysihat, facebox and wysihat_engine javascript libraries) and two stylesheets (facebox.css and wysihat.css). Include those -- together with the rails :default set -- in your layouts file:
+WysiHat Engine comes with a minfied and concatenated file called wysihat_engine_pack.js (it includes the wysihat, facebox and wysihat_engine javascript libraries) and two stylesheets (facebox.css and wysihat.css). Include those -- together with the rails :default set -- in your layouts file:
 
 bc. <%= javascript_include_tag :defaults, 'wysihat_engine_pack' %>
 <%= stylesheet_link_tag 'facebox', 'wysihat' %>
