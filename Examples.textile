@@ -11,7 +11,7 @@ bc. <% form_for(@page) do |f| %>
   </p>
 <% end %>
 
-You'll get the standard button set with the buttons @:bold@, @:italic@, @:underline@, @:justify_left@, @:justify_center@, @:justify_right@, @:insert_ordered_list@, @:insert_unordered_list@, @:undo@, @:redo@, @:link@, @:html@ and @:image@.
+You'll get the standard button set with the buttons @:bold@, @:italic@, @:underline@, @strikethrough@, @:justify_left@, @:justify_center@, @:justify_right@, @:insert_ordered_list@, @:insert_unordered_list@, @:undo@, @:redo@, @:link@, @:html@ and @:image@.
 
 If you don't want that, you can use the @:buttons@ option to add only the ones you want, like this:
 
