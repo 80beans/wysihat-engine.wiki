@@ -4,7 +4,7 @@ First, install the gem
 
 And add this to your environment file:
 
-@config.gem 'wysihat-engine' @
+@config.gem 'wysihat-engine'@
 
 (If you get the @... could not find gem ...@-error, just run @gem sources -a http://gemcutter.org@ and try again)
 
