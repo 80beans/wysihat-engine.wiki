@@ -12,7 +12,7 @@ bc. rake minify
 
 When you update the SASS files, be sure to generate some CSS files too. It's as simple as with the javascript files. Just run:
 
-br. rake cssify
+bc. rake cssify
 
 If you don't use SASS, but want to update the CSS files you can create a SASS version too:
 
