@@ -1,1 +1,1 @@
-Welcome to the wysihat-engine wiki!
+WysiHat-Engine is a simple Rails Engine to get everyone up and running with "Wysihat":http://github.com/josh/wysihat  fast.
