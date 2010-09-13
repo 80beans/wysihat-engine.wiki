@@ -15,7 +15,7 @@ And migrate your database
 
 bc. rake db:migrate
 
-h2. Including the javascript & css files
+h2. Including the javascripts & stylesheets
 
 Now you have to add some javascript and stylesheet includes in your layouts file
 This includes the default, wysihat and the facebox javascript libraries. It also includes the facebox stylesheet:
