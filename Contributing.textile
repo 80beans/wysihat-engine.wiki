@@ -1,8 +1,8 @@
-The WysiHatEngine is in an early stage, but under heavy development. We try to make it great and we'd love you to help. If you have any idea, please "send a message to Jeff":http://github.com/inbox/new/jeffkreeftmeijer, "create an issue":http://github.com/80beans/wysihat-engine/issues/, or even better: "fork it":http://github.com/80beans/wysihat-engine/fork.
+The WysiHat Engine is in an early stage, but under heavy development. We try to make it great and we'd love you to help. If you have any idea, please "send a message to Jeff":http://github.com/inbox/new/jeffkreeftmeijer, "create an issue":http://github.com/80beans/wysihat-engine/issues/, or even better: "fork it":http://github.com/80beans/wysihat-engine/fork.
 
 h1. Flexibility
 
-The WysiHatEngine is a gem, build to be vendored into a project. After doing that, the users can update the controllers, models and views to their likings. It's important to keep this in mind, because we don't want to lose our flexibility. And that's why we didn't add form validations to the file uploads ;)
+The WysiHat Engine is a gem, built to be vendored into a project. After doing that, the users can update the controllers, models and views to their likings. It's important to keep this in mind, because we don't want to lose our flexibility. And that's why we didn't add form validations to the file uploads ;)
 
 h1. Javascript files
 
