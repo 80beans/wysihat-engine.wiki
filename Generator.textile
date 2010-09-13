@@ -14,4 +14,8 @@ We use a concatenated & minfied javascript file -- wysihat_engine_pack.js -- to 
 
 bc. script/generate wysihat --include-js-src
 
+There's an option to use sass stylesheets instead of the default css ones. Just do this:
+
+bc. script/generate wysihat --sass
+
 We'll be adding more optional parameters, so stay tuned! :)
