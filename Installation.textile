@@ -1,10 +1,10 @@
-First, install the plugin
+First, install the gem
 
-@script/plugin install git://github.com/80beans/wysihat-engine.git@
+@sudo gem install wysihat-engine@
 
-Then copy the required files to your app by running this rake task:
+Then copy the required files to your app by running the generator:
 
-@rake wysihat_engine:sync@
+@script/generate wysihat@
 
 And migrate your database
 
