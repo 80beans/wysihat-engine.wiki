@@ -6,8 +6,12 @@ This will copy the javascripts, stylesheets and images to your project. After th
 
 h1. Optional Parameters
 
-By default, the generator will add a WysiHat stylesheet and a bunch of icons for the buttons. If you don't want that, just run the generator like this:
+The generator will add a WysiHat stylesheet and a bunch of icons for the buttons to make everything look pretty. If you don't want that, just run the generator like this:
 
 bc. script/generate wysihat --no-stylesheet
+
+We use a concatenated & minfied javascript file -- wysihat_engine_pack.js -- to keep it down on the filesize and HTTP requests. If you want the javascript source to be copied to your application too, run it like this:
+
+bc. script/generate wysihat --include-js-src
 
 We'll be adding more optional parameters, so stay tuned! :)
