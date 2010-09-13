@@ -15,17 +15,13 @@ And migrate your database
 
 bc. rake db:migrate
 
-h2. Including the javascripts & stylesheets
+h2. Including the javascript & stylesheets
 
-Now you have to add some javascript and stylesheet includes in your layouts file
-This includes the default, wysihat and the facebox javascript libraries. It also includes the facebox stylesheet:
+Now you have to add some javascript and stylesheet includes in your layouts file.
 
-bc. <%= javascript_include_tag :defaults, 'wysihat', 'wysihat_engine', 'facebox' %>
-<%= stylesheet_link_tag 'facebox' %>
+WysiHatEngine comes with a minfied and concatenated file called wysihat_engine_pack.js (it includes the wysihat, facebox and wysihat_engine javascript libraries) and two stylesheets (facebox.css and wysihat.css). Include those -- together with the rails :default set -- in your layouts file:
 
-If you want to use the simple wysihat stylesheet included in the plugin, you should add this to your layouts file:
-
-bc. <%= javascript_include_tag :defaults, 'wysihat', 'wysihat_engine', 'facebox' %>
+bc. <%= javascript_include_tag :defaults, 'wysihat_engine_pack' %>
 <%= stylesheet_link_tag 'facebox', 'wysihat' %>
 
 h2. Using the editor
