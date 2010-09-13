@@ -1,4 +1,4 @@
-When you add the WysiHat-Editor to your form without giving any extra options:
+When you add the WysiHat Editor to your form without giving any extra options:
 
 bc. <% form_for(@page) do |f| %>
   <%= f.error_messages %>
