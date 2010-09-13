@@ -1,0 +1,13 @@
+The WysiHatEngine comes with a generator to get you up and running. After you installed the gem, you can run it like this:
+
+bc. script/generate wysihat
+
+This will copy the javascripts, stylesheets and images to your project. After that, it will install the "responds_to_parent":http://github.com/markcatley/responds_to_parent/ plugin. 
+
+h1. Optional Parameters
+
+By default, the generator will add a WysiHat stylesheet and a bunch of icons for the buttons. If you don't want that, just run the generator like this:
+
+bc. script/generate wysihat --no-stylesheet
+
+We'll be adding more optional parameters, so stay tuned! :)
