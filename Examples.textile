@@ -1,0 +1,14 @@
+When you add the WysiHat-Editor to your form without giving any extra options:
+
+bc. <% form_for(@page) do |f| %>
+  <%= f.error_messages %>
+  <p>
+    <%= f.label :content %><br />
+    <%= f.wysihat_editor :content %>
+  </p>
+  <p>
+    <%= f.submit 'Create' %>
+  </p>
+<% end %>
+
+You'll get the standard button set with the buttons @:bold@, @:italic@, @:underline@, @:justify_left@, @:justify_center@, @:justify_right@, @:insert_ordered_list@, @:insert_unordered_list@, @:undo@, @:redo@, @:link@, @:html@ and @:image@.
