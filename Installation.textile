@@ -20,12 +20,12 @@ Now you have to add some javascript and stylesheet includes in your layouts file
 
 This includes the default, wysihat and the facebox javascript libraries. It also includes the facebox stylesheet:
 
-bc. <%= javascript_include_tag :defaults, 'wysihat', 'facebox' %>
+bc. <%= javascript_include_tag :defaults, 'wysihat', 'wysihat_engine', 'facebox' %>
 <%= stylesheet_link_tag 'facebox' %>
 
 If you want to use the simple wysihat stylesheet included in the plugin, you should add this to your layouts file:
 
-bc. <%= javascript_include_tag :defaults, 'wysihat', 'facebox' %>
+bc. <%= javascript_include_tag :defaults, 'wysihat', 'wysihat_engine', 'facebox' %>
 <%= stylesheet_link_tag 'facebox', 'wysihat' %>
 
 After installing, you can use the @wysihat_editor@ form field in your forms, like this:
