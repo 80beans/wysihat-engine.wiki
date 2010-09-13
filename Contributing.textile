@@ -4,8 +4,18 @@ h1. Flexibility
 
 The WysiHat Engine is a gem, built to be vendored into a project. After doing that, the users can update the controllers, models and views to their likings. It's important to keep this in mind, because we don't want to lose our flexibility. And that's why we didn't add form validations to the file uploads ;)
 
-h1. Javascript files
+h1. Javascript, CSS and SASS files
 
 When you decide to work on the javascript files, please don't forget about the minified version (generators/wysihat/templates/javascripts/wysihat_engine_pack.js) which contains all three javascript files needed for the engine. Creating it is simple; change the other javascript files and when you're done, run:
 
 bc. rake minify
+
+When you update the SASS files, be sure to generate some CSS files too. It's as simple as with the javascript files. Just run:
+
+br. rake cssify
+
+If you don't use SASS, but want to update the CSS files you can create a SASS version too:
+
+bc. rake sassify
+
+Be sure to test it, since there are some little glitches in @css2sass@. Even better; "use SASS":http://sass-lang.com/. It'll make your life easier ;)
